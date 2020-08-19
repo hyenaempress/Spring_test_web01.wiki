@@ -1,1 +1,1 @@
-Welcome to the Spring_test_web01 wiki!
+Home 스프링 입문 코드로 배우는 스트링 부트 MVC, DB접근기술
